@@ -1,0 +1,8 @@
+{
+  "project": "CV Web Profesional",
+  "author": "Rebeca Carrillo Mendoza",
+  "theme": "gold-black",
+  "animation": "smoke-gold",
+"version": "1.0",
+"liveServer.settings.port": 5501
+}
